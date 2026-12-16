@@ -60,4 +60,5 @@ To learn more about Saferpay please check www.saferpay.com.
 - [Spec version 1.4](https://saferpay.github.io/jsonapi/1.4)
 - [Spec version 1.3](https://saferpay.github.io/jsonapi/1.3)
 - [Spec version 1.2](https://saferpay.github.io/jsonapi/1.2)
-- Spec version 1.1 and 1.0 on demand
+- [Spec version 1.1](https://saferpay.github.io/jsonapi/1.1)
+- [Spec version 1.0](https://saferpay.github.io/jsonapi/1.0)
