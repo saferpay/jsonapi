@@ -1,6 +1,6 @@
-# Saferpay JSON API
+# Saferpay API
 
-This project provides the source for [JSON API documentation](https://saferpay.github.io/jsonapi) and describes how to integrate with the newest Saferpay API.
+This project provides the source for the [Saferpay API documentation](https://saferpay.github.io/jsonapi) and describes how to integrate with the newest Saferpay API.
 
 To learn more about Saferpay please check www.saferpay.com.
 
