@@ -692,7 +692,8 @@ pointer-events: none;
   <script src="../formats.js"></script>
   <script>
     var select = document.getElementById('version-select');
-    var currentVersion = location.pathname.split('/').slice(-2)[0];
+    var pathVersion = location.pathname.split('/').slice(-2)[0];
+    var currentVersion = window.SAFERPAY_API_VERSIONS.indexOf(pathVersion) >= 0 ? pathVersion : window.SAFERPAY_API_VERSIONS[0];
     window.SAFERPAY_API_VERSIONS.forEach(function (v) {
       var option = document.createElement('option');
       option.value = '../' + v + '/index.html';
